@@ -9,7 +9,7 @@ require (
 	github.com/palantir/amalgomate v1.64.0
 	github.com/palantir/go-importalias v1.48.0
 	github.com/palantir/godel/v2 v2.209.0
-	github.com/palantir/okgo v1.77.0
+	github.com/palantir/okgo v1.78.0
 	github.com/palantir/pkg/cobracli v1.4.0
 	github.com/pkg/errors v0.9.1
 	github.com/spf13/cobra v1.10.2
